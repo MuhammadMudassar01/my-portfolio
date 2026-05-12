@@ -1,0 +1,259 @@
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Muhammad Mudassar Portfolio Website">
+
+    <meta name="keywords" content="Frontend Developer, Portfolio, HTML, CSS, JavaScript">
+
+    <meta name="author" content="Muhammad Mudassar">
+
+    <title>Muhammad Mudassar | Frontend Developer</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<script src="script.js"></script>
+
+<body>
+    <!-- Header Section -->
+    <header>
+
+        <h1>Muhammad Mudassar</h1>
+        <p>
+            <span id="typing-text"></span>
+        </p>
+
+        <img src="./Profile Pic.jpeg" alt="Muhammad Mudassar" width="180">
+
+        <hr>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#education">Education</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle">Toggle Theme</button>
+
+    </header>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about" class="hidden">
+
+        <h2>About Me</h2>
+
+        <p>
+            Assalam-o-Alaikum! I'm Muhammad Mudassar, a Software Engineering
+            student with a strong interest in frontend web development and
+            modern web technologies. I enjoy creating clean, responsive,
+            and user-friendly websites while continuously improving my
+            technical and problem-solving skills.
+        </p>
+
+        <p>
+            Currently, I am focused on strengthening my expertise in
+            HTML5, CSS3, and frontend development fundamentals while
+            building real-world projects to enhance my practical experience.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <!-- Skills Section -->
+    <section id="skills" class="hidden">
+
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">Git & GitHub</span>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Education Section -->
+    <section id="education" class="hidden">
+
+        <h2>Education</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Degree</th>
+                <th>Institute</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>BS Software Engineering</td>
+                <td>The Islamia University of Bahawalpur</td>
+                <td>2025 - Present</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <!-- Projects Section -->
+    <section id="projects" class="hidden">
+
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal portfolio website developed using HTML5.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Image Gallery Website</h3>
+            <p>A modern responsive image gallery built with HTML5 and CSS3.</p>
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Career Goals Section -->
+    <section id="goals" class="hidden">
+
+        <h2>Career Goals</h2>
+
+        <p>
+            My goal is to become a professional full-stack web developer
+            and build modern, high-quality web applications that provide
+            excellent user experiences and solve real-world problems.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <!-- Learning Journey Section -->
+    <section id="learning" class="hidden">
+
+        <h2>Learning Journey</h2>
+
+        <p>
+            I believe in continuous learning and self-improvement.
+            Currently, I am exploring modern frontend development,
+            responsive layouts, and best practices for clean and
+            maintainable code.
+        </p>
+
+        <h3>Currently Learning</h3>
+
+        <ul>
+            <li>Advanced HTML5 Structure</li>
+            <li>Modern CSS3 Styling</li>
+            <li>Responsive Web Design</li>
+            <li>Git & GitHub Workflow</li>
+            <li>JavaScript Fundamentals</li>
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hidden">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label>Full Name:</label><br>
+            <input type="text" id="name" required />
+            <br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" id="email" required />
+            <br><br>
+
+            <label>Reason for Contact:</label><br>
+
+            <select required>
+
+                <option value="">Select an option</option>
+
+                <option>Project Collaboration</option>
+                <option>Freelance Opportunity</option>
+                <option>Internship Opportunity</option>
+                <option>Professional Networking</option>
+                <option>General Inquiry</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Message:</label><br>
+
+            <textarea rows="5" id="message"></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Send Message" />
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <!-- Social Links -->
+    <section class="hidden">
+
+        <h2>Connect With Me</h2>
+
+        <a href="https://www.linkedin.com/in/muhammad-mudassar-86b698401" target="_blank">
+            LinkedIn
+        </a>
+
+        <br>
+
+        <a href="https://github.com/MuhammadMudassar01" target="_blank">
+            GitHub
+        </a>
+
+        <br>
+
+        <a href="mailto:muhammadmudassar0100@gmail.com">
+            Email Me
+        </a>
+
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Muhammad Mudassar | Frontend Web Developer</p>
+        <p>Built with HTML, CSS & JavaScript</p>
+    </footer>
+</body>
+
+</html>
